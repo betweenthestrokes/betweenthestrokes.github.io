@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" data-type="gallery">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="description" content="Walk through a virtual museum of Chinese calligraphy, examine historical scrolls, and practice from the collection.">
+  <meta name="theme-color" content="#30100e">
+  <meta name="page-type" content="product">
+  <meta name="site-kind" content="other">
+  <title>Gallery · Between the Strokes</title>
+  <link rel="alternate" hreflang="en" href="https://betweenthestrokes.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://betweenthestrokes.github.io/zh/">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/study.css">
+  <script src="/storefront.js" defer></script>
+  <link rel="preload" as="image" href="/gallery/title-ink-mounted.webp" media="(prefers-reduced-motion: no-preference)">
+  <script src="/gallery/visit.js" defer></script>
+  <link rel="stylesheet" href="/museum.css?v=gallery">
+  <script src="/practice/studio.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Between the Strokes">
+  <meta property="og:title" content="Between the Strokes · A Virtual Calligraphy Museum">
+  <meta property="og:description" content="Walk through a virtual museum of Chinese calligraphy, examine historical scrolls, and practice from the collection.">
+  <meta property="og:url" content="https://betweenthestrokes.github.io/">
+  <meta property="og:image" content="https://betweenthestrokes.github.io/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://betweenthestrokes.github.io/">
+  <meta name="google-site-verification" content="AiQanSTnMYiav5h23Lj5rMyAsJ2EUvRK41MyWGvNHXQ" />
+</head>
+<body class="lesson-page museum gallery-page">
+  <a class="skip" href="#calligraphy">Skip to gallery</a>
+  <header class="museum-header">
+    <div class="museum-wrap header-row">
+      <a class="museum-brand" href="/"><img class="brand-mark" src="/logo.png" alt="" aria-hidden="true">Between the Strokes</a>
+      <nav aria-label="Museum navigation">
+        <a href="/">Home</a>
+        <a href="/shop/">Shop</a>
+        <a class="museum-language" href="/zh/gallery/" lang="zh-Hans">中文</a>
+      </nav>
+    </div>
+  </header>
+  <main id="lesson">
+    <section class="museum-hall" id="calligraphy" aria-labelledby="hall-title">
+      <header class="museum-wrap room-heading" id="couplets">
+        <h2 id="hall-title">The calligraphy hall</h2>
+        <p>Walk down the hall, then select an artwork on the wall to examine it.</p>
+      </header>
+      <div class="hall-viewport" tabindex="0" aria-describedby="hall-walk-hint">
+        <div class="hall-scene">
+          <div class="room-surface room-floor" aria-hidden="true"></div>
+          <div class="room-surface room-ceiling" aria-hidden="true">
+            <span class="room-fixture"></span><span class="room-fixture"></span>
+            <span class="room-fixture"></span><span class="room-fixture"></span>
+          </div>
+          <div class="room-surface room-partition room-partition-left" aria-hidden="true"></div>
+          <div class="room-surface room-partition room-partition-right" aria-hidden="true"></div>
+          <div class="room-surface room-back" aria-hidden="true"></div>
+          <div class="room-surface room-tunnel room-tunnel-left" aria-hidden="true"></div>
+          <div class="room-surface room-tunnel room-tunnel-right" aria-hidden="true"></div>
+          <div class="room-surface room-tunnel-floor" aria-hidden="true"></div>
+          <div class="room-surface room-tunnel-ceiling" aria-hidden="true"></div>
+          <div class="room-surface room-wall room-left">
+            <div class="wall-work wall-weng"><a class="art-frame" href="#weng" data-exhibit aria-label="Examine Regular-script calligraphic couplet">
+              <img src="/artwork.jpg" alt="Regular-script calligraphic couplet" loading="lazy">
+            </a><div class="wall-plaque" aria-hidden="true"><b>Weng Tonghe</b><span>Qing dynasty</span></div></div>
+            <div class="wall-work wall-mi"><a class="art-frame" href="#mi" data-exhibit aria-label="Examine Poem Written in a Boat on the Wu River">
+              <img src="/gallery/mi.jpg" alt="Poem Written in a Boat on the Wu River" loading="lazy">
+            </a><div class="wall-plaque" aria-hidden="true"><b>Mi Fu</b><span>Northern Song</span></div></div>
+          </div>
+          <div class="room-surface room-wall room-right">
+            <div class="wall-work wall-zhao"><a class="art-frame" href="#zhao" data-exhibit aria-label="Examine Four Anecdotes from the Life of Wang Xizhi">
+              <img src="/gallery/zhao-detail.jpg" alt="Four Anecdotes from the Life of Wang Xizhi" loading="lazy">
+            </a><div class="wall-plaque" aria-hidden="true"><b>Zhao Mengfu</b><span>Yuan dynasty</span></div></div>
+            <div class="wall-work wall-wang"><a class="art-frame" href="#wang" data-exhibit aria-label="Examine Poem Written on Mount Qingliang">
+              <img src="/gallery/wang.jpg" alt="Poem Written on Mount Qingliang" loading="lazy">
+            </a><div class="wall-plaque" aria-hidden="true"><b>Wang Duo</b><span>Ming dynasty</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="museum-wrap hall-controls" hidden>
+        <div class="hall-move">
+          <button type="button" data-step="-1">↓ Step back</button>
+          <span class="hall-position" role="status">Hall entrance</span>
+          <button type="button" data-step="1">↑ Walk forward</button>
+        </div>
+        <div class="hall-look">
+          <button type="button" data-turn="-1">← Look left</button>
+          <button type="button" data-turn="0">Face forward</button>
+          <button type="button" data-turn="1">Look right →</button>
+        </div>
+        <p id="hall-walk-hint">Drag to look around. Use left and right arrows to turn and up and down arrows to walk.</p>
+      </div>
+      <nav class="museum-wrap hall-index" aria-label="Artwork index">
+        <a href="#weng" data-exhibit>Weng Tonghe ↗</a><a href="#mi" data-exhibit>Mi Fu ↗</a><a href="#zhao" data-exhibit>Zhao Mengfu ↗</a><a href="#wang" data-exhibit>Wang Duo ↗</a>
+      </nav>
+    </section>
+
+    <section class="museum-wrap practice-room" id="practice" aria-labelledby="practice-title">
+      <p class="kicker">Practice studio</p>
+      <h2 id="practice-title">At the writing desk</h2>
+      <p>Practice from Weng Tonghe’s couplet with the drawing board or download a printable exercise.</p>
+      <div class="practice-materials">
+        <div id="sample">
+          <h3>Free exercises</h3>
+          <ul>
+            <li><a href="/sample.pdf">Copy the character 仁 ↗</a></li>
+            <li><a href="/practice/spacing.pdf">Spacing and Balance ↗</a></li>
+            <li><a href="/practice/columns.pdf">From Character to Column ↗</a></li>
+          </ul>
+        </div>
+        <div id="workbook">
+          <h3>Complete set of nine workbooks · $5</h3>
+          <p><a href="/shop/">Browse the workbook shop ↗</a></p>
+          <a class="action" href="https://payhip.com/b/hQH34">Buy the complete set ↗</a>
+        </div>
+      </div>
+        <div class="studio" hidden>
+          <div>
+            <h3>Practice studio</h3>
+            <p id="studio-help">Choose a character, then draw with a finger, stylus, or mouse. Download your drawing to keep it.</p>
+            <div class="studio-options">
+              <label for="studio-character">Character</label>
+              <select id="studio-character">
+                <option value="ren">仁 · rén</option>
+                <option value="bi">比 · bǐ</option>
+                <option value="xing">性 · xìng</option>
+                <option value="wen">溫 · wēn</option>
+              </select>
+              <label><input id="studio-trace" type="checkbox"> Trace the model</label>
+              <label><input id="studio-grid" type="checkbox" checked> Show grid</label>
+            </div>
+          </div>
+          <figure class="studio-reference">
+            <img width="360" height="365" alt="Selected character from the scroll" loading="lazy">
+            <figcaption>Original scroll detail</figcaption>
+          </figure>
+          <div class="studio-work">
+            <div class="studio-board has-grid">
+              <canvas width="800" height="800" aria-label="Calligraphy drawing board" aria-describedby="studio-help"></canvas>
+            </div>
+            <div class="studio-actions">
+              <button type="button" id="studio-undo" disabled>Undo</button>
+              <button type="button" id="studio-clear" disabled>Clear</button>
+              <button type="button" id="studio-save" disabled>Download PNG</button>
+            </div>
+          </div>
+        </div>
+    </section>
+  </main>
+  <dialog class="art-detail" id="weng" aria-labelledby="weng-title">
+    <form method="dialog"><button class="close" aria-label="Close artwork">×</button></form>
+    <div class="detail-art"><a href="/artwork.jpg" target="_blank" rel="noopener" aria-label="Open high-resolution image"><img src="/artwork.jpg" loading="lazy" alt="Regular-script calligraphic couplet"></a></div>
+    <div class="detail-copy">
+      <p class="kicker">Weng Tonghe</p>
+      <h2 id="weng-title">Regular-script calligraphic couplet</h2>
+      <p class="medium">Qing dynasty · Ink on red printed paper</p>
+      <p class="history">Weng Tonghe (1830–1904) wrote this pair of hanging scrolls in regular script. Read the right scroll from top to bottom, then move to the left. The red paper makes the open spaces within each black character easy to see.</p>
+      <h3>At the practice table</h3>
+      <p>Copy 仁 from the right scroll. Compare the gap between its two parts with the gap in your own copy.</p>
+      <div class="detail-actions"><a class="action" href="#sample">Explore practice materials</a>
+        <a href="#workbook">Explore workbooks</a>
+        <a href="https://www.metmuseum.org/art/collection/search/36122" target="_blank" rel="noopener">The Met collection record ↗</a>
+      </div>
+    </div>
+    <div class="print-grid" aria-hidden="true"></div>
+  </dialog><dialog class="art-detail" id="mi" aria-labelledby="mi-title">
+    <form method="dialog"><button class="close" aria-label="Close artwork">×</button></form>
+    <div class="detail-art"><a href="/gallery/mi.jpg" target="_blank" rel="noopener" aria-label="Open high-resolution image"><img src="/gallery/mi.jpg" loading="lazy" alt="Poem Written in a Boat on the Wu River"></a></div>
+    <div class="detail-copy">
+      <p class="kicker">Mi Fu</p>
+      <h2 id="mi-title">Poem Written in a Boat on the Wu River</h2>
+      <p class="medium">Northern Song · ca. 1095 · Ink on paper</p>
+      <p class="history">Mi Fu (1051–1107) worked with his arm suspended, guiding the brush from the elbow. Across the handscroll, characters tilt, widen and tighten as his brush changes pace.</p>
+      <h3>At the practice table</h3>
+      <p>Copy three neighboring characters from one column. Look for changes in stroke weight and preserve the uneven spaces between characters.</p>
+      <div class="detail-actions"><button class="action" type="button" data-print>Print practice sheet</button>
+        <a href="https://www.metmuseum.org/art/collection/search/39919" target="_blank" rel="noopener">The Met collection record ↗</a>
+      </div>
+    </div>
+    <div class="print-grid" aria-hidden="true"></div>
+  </dialog><dialog class="art-detail" id="zhao" aria-labelledby="zhao-title">
+    <form method="dialog"><button class="close" aria-label="Close artwork">×</button></form>
+    <div class="detail-art"><a href="/gallery/zhao-detail.jpg" target="_blank" rel="noopener" aria-label="Open high-resolution image"><img src="/gallery/zhao-detail.jpg" loading="lazy" alt="Four Anecdotes from the Life of Wang Xizhi"></a></div>
+    <div class="detail-copy">
+      <p class="kicker">Zhao Mengfu</p>
+      <h2 id="zhao-title">Four Anecdotes from the Life of Wang Xizhi</h2>
+      <p class="medium">Yuan dynasty · 1310s · Ink on paper</p>
+      <p class="history">Zhao Mengfu (1254–1322) looked to earlier masters for models. Here he recounts stories about the fourth-century calligrapher Wang Xizhi in a flowing cursive hand.</p>
+      <h3>At the practice table</h3>
+      <p>Pick a short passage and follow its rhythm from top to bottom. Notice where the brush connects strokes and where white space interrupts the movement.</p>
+      <div class="detail-actions"><button class="action" type="button" data-print>Print practice sheet</button>
+        <a href="/gallery/zhao.jpg" target="_blank" rel="noopener">View the full handscroll ↗</a>
+        <a href="https://www.metmuseum.org/art/collection/search/40509" target="_blank" rel="noopener">The Met collection record ↗</a>
+      </div>
+    </div>
+    <div class="print-grid" aria-hidden="true"></div>
+  </dialog><dialog class="art-detail" id="wang" aria-labelledby="wang-title">
+    <form method="dialog"><button class="close" aria-label="Close artwork">×</button></form>
+    <div class="detail-art"><a href="/gallery/wang.jpg" target="_blank" rel="noopener" aria-label="Open high-resolution image"><img src="/gallery/wang.jpg" loading="lazy" alt="Poem Written on Mount Qingliang"></a></div>
+    <div class="detail-copy">
+      <p class="kicker">Wang Duo</p>
+      <h2 id="wang-title">Poem Written on Mount Qingliang</h2>
+      <p class="medium">Late Ming · 1641 · Ink on paper</p>
+      <p class="history">Wang Duo (1592–1652) composed this poem at a friend’s banquet. In the large hanging scroll, dense strokes alternate with open paper. In places, wet ink ran when the finished sheet was lifted.</p>
+      <h3>At the practice table</h3>
+      <p>Copy a short vertical sequence. Compare how a broad dark stroke changes the balance of the character beside a thinner one.</p>
+      <div class="detail-actions"><button class="action" type="button" data-print>Print practice sheet</button>
+        <a href="https://www.metmuseum.org/art/collection/search/49029" target="_blank" rel="noopener">The Met collection record ↗</a>
+      </div>
+    </div>
+    <div class="print-grid" aria-hidden="true"></div>
+  </dialog>
+  <footer class="museum-wrap museum-footer"><div>
+    <p><a href="https://betweenthestrokes.github.io/zh/" hreflang="zh-Hans">Chinese site for mainland visitors</a></p>
+    <section class="order-help" aria-labelledby="order-help-title">
+      <h2 id="order-help-title">Workbook orders and downloads</h2>
+      <p>Between the Strokes creates these workbooks. After purchase, Payhip sends a download link to your checkout email.</p>
+      <p>Missing an email or having trouble opening a file? Email <a href="mailto:yiyisher11@gmail.com">yiyisher11@gmail.com</a> with the workbook title.</p>
+      <p><a href="https://payhip.com/terms/end-user">Payhip buyer license</a> · <a href="https://payhip.com/privacy">Payhip privacy policy</a></p>
+    </section>
+    <p>Weng Tonghe, <cite>Regular-script Calligraphic Couplet</cite>, Qing dynasty. The Metropolitan Museum of Art, Seymour Fund, 1976. Object 1976.384.2a, b. Public domain. <a href="https://www.metmuseum.org/art/collection/search/36122">View collection record ↗</a></p>
+    <p><a href="/chinese-calligraphy-practice-booklet/">Free Chinese Calligraphy Starter Set for Beginners</a></p>
+    <p>An independent lesson based on the artwork.</p>
+  </div>
+    <a href="#lesson">Back to entrance ↑</a>
+  </footer>
+</body></html>

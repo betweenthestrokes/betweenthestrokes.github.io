@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>Your name scroll · Between the Strokes</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>*{box-sizing:border-box}body{max-width:38rem;margin:8vh auto;padding:1.5rem;background:#f5eddd;color:#291e16;font:1.1rem/1.6 Georgia,"Songti SC",serif}h1{line-height:1.12}label,input,button{display:block}input,button{font:inherit;padding:.65rem;margin:.5rem 0 1rem}input{width:100%}button{background:#802f25;color:white;border:0;cursor:pointer}small{font-size:.92rem}</style>
+<header>Between the Strokes · 笔画之间</header><main><h1>Your name scroll<br><span lang="zh">专属姓名帖</span></h1>
+<p>Enter the characters exactly as you want them printed. Your numbered 5 × 7 inch scroll will be emailed to your checkout address. The shop receives a copy.</p>
+<p lang="zh">请填写希望印在帖上的汉字，可用简体或繁体。我们会将带编号的姓名帖发送到您结账时使用的邮箱，并向本店发送一份副本。</p>
+<form><label for="name">Chinese name · 中文姓名 <small>(1–8 字)</small></label><input id="name" required autocomplete="off"><button>Request my scroll · 领取姓名帖</button></form><p id="message" role="status"></p></main>
+<script>
+const token=location.hash.slice(1),form=document.querySelector('form'),message=document.querySelector('#message');
+if (!token){form.hidden=true;message.textContent='Open the private link in your purchase email. 请使用邮件中的专属链接。'}
+form.onsubmit=async e=>{e.preventDefault();const name=document.querySelector('input').value.trim();
+if(!/^\p{Unified_Ideograph}{1,8}$/u.test(name)){message.textContent='Enter 1–8 Chinese characters. 请输入一至八个汉字。';return}
+const btn=form.querySelector('button');btn.disabled=true;
+try{const r=await fetch('/api/keepsakes/claim',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,token})});
+if(r.ok){form.hidden=true;message.textContent='Your request is in. Look for your scroll by email. 已收到，请留意邮件。'}
+else if(r.status===409){message.textContent='This link was already used or is unavailable. Reply to the shop email for help. 此链接已使用或失效，请回复店铺邮件。'}
+else throw Error()}catch{message.textContent='Please try again. 请稍后重试。'}finally{btn.disabled=false}};
+</script></html>

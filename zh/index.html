@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-Hans" data-type="product">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="description" content="漫步中国书法虚拟展馆，细读历代书法作品与对联，下载临习资料。">
+  <meta name="theme-color" content="#30100e">
+  <meta name="page-type" content="product">
+  <meta name="site-kind" content="other">
+  <title>笔画之间 · 中国书法虚拟展馆</title>
+  <link rel="alternate" hreflang="en" href="https://betweenthestrokes.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://betweenthestrokes.github.io/zh/">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/study.css">
+  <script src="/storefront.js" defer></script>
+  <link rel="preload" as="image" href="/gallery/title-ink-mounted.webp" media="(prefers-reduced-motion: no-preference)">
+  <script src="/gallery/title-cursive.js" defer></script>
+  <script src="/museum.js?v=cursive-tilt" defer></script>
+  <link rel="stylesheet" href="/museum.css?v=gallery">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="笔画之间">
+  <meta property="og:title" content="笔画之间 · 中国书法虚拟展馆">
+  <meta property="og:description" content="漫步中国书法虚拟展馆，细读历代书法作品与对联，下载临习资料。">
+  <meta property="og:url" content="https://betweenthestrokes.github.io/zh/">
+  <meta property="og:image" content="https://betweenthestrokes.github.io/og-zh.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://betweenthestrokes.github.io/zh/">
+</head>
+<body class="lesson-page museum landing">
+  <a class="skip" href="#lesson">跳至展廊</a>
+  <header class="museum-header">
+    <div class="museum-wrap header-row">
+      <a class="museum-brand" href="/zh/"><img class="brand-mark" src="/logo.png" alt="" aria-hidden="true">笔画之间</a>
+      <nav aria-label="展馆导航">
+        <a href="/zh/gallery/">展廊</a>
+        <a href="/zh/shop/">商店</a>
+        <a class="museum-language" href="/" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <dialog class="entry-scroll" id="entry-scroll" aria-label="挥毫开场">
+    <form method="dialog"><button class="entry-skip" autofocus>跳过开场</button></form>
+    <div class="entry-screen">
+        <div class="opening">
+          <div class="scroll-surface" aria-hidden="true">
+            <div class="scroll-paper">
+              <span class="scroll-fallback" lang="zh">笔画之间</span>
+              <canvas width="820" height="410" hidden></canvas>
+            </div>
+            <div class="scroll-rod"></div>
+          </div>
+          <button class="text-button" id="replay" hidden>重播挥毫</button>
+        </div>
+    </div>
+  </dialog>  <main id="lesson">
+    <section class="hero" aria-labelledby="lesson-title">
+      <div class="hero-gallery" aria-hidden="true">
+        <div class="gallery-track">
+          <div class="gallery-strip">
+            <img src="/gallery/mi.webp" alt="">
+            <img src="/gallery/wang.webp" alt="">
+            <img src="/gallery/zhao.webp" alt="">
+          </div>
+          <div class="gallery-strip">
+            <img src="/gallery/mi.webp" alt="">
+            <img src="/gallery/wang.webp" alt="">
+            <img src="/gallery/zhao.webp" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="wrap hero-frame">
+        <div class="hero-copy">
+          <h1 id="lesson-title"><span>笔画</span><span>之间</span></h1>
+          <p class="intro">硬笔书法入门。从一个“仁”字开始，跟着清代翁同龢的《楷书对联》学看笔画之间的留白。</p>
+          <div class="hero-actions">
+            <a class="button" href="/zh/gallery/">进入展厅</a>
+          </div>
+        </div>
+        <figure class="exhibit">
+          <div class="exhibit-art">
+            <div class="couplet-overview">
+              <img class="couplet-art" src="/couplet-overview.jpg" width="713" height="1600" alt="翁同龢《楷书对联》的两幅红底挂轴">
+              <span class="crop-marker" aria-hidden="true" hidden></span>
+            </div>
+            <div class="scroll-window">
+              <img class="hero-art" src="/hero.webp" id="scroll-art" width="552" height="3025" alt="翁同龢对联右幅的放大局部" fetchpriority="high">
+            </div>
+          </div>
+          <figcaption class="exhibit-controls">
+            <div class="exhibit-credit">
+              <p>清代翁同龢《楷书对联》</p>
+              <a class="artwork" href="/artwork.jpg">打开原图</a>
+            </div>
+            <label class="scroll-lens" hidden>
+              滑动查看右幅
+              <input type="range" min="0" max="100" value="44" id="scroll-position" aria-controls="scroll-art">
+            </label>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+  <dialog class="art-detail" id="weng" aria-labelledby="weng-title">
+    <form method="dialog"><button class="close" aria-label="关闭作品">×</button></form>
+    <div class="detail-art"><a href="/artwork.jpg" target="_blank" rel="noopener" aria-label="打开高清图像"><img src="/artwork.jpg" loading="lazy" alt="楷书对联"></a></div>
+    <div class="detail-copy">
+      <p class="kicker">翁同龢</p>
+      <h2 id="weng-title">楷书对联</h2>
+      <p class="medium">清代 · 红色印花纸本墨书</p>
+      <p class="history">翁同龢（1830–1904）以楷书写成这副对联。先从上到下读右联，再读左联。红底衬出墨色，也让字内的留白格外清楚。</p>
+      <h3>临习提示</h3>
+      <p>临写右联中的「仁」，比较原作和习字中左右两部分之间的空隙。</p>
+      <div class="detail-actions"><a class="action" href="#sample">查看练习资料</a>
+        <a href="#workbook">查看练习册</a>
+        <a href="https://www.metmuseum.org/art/collection/search/36122" target="_blank" rel="noopener">大都会艺术博物馆藏品档案 ↗</a>
+      </div>
+    </div>
+    <div class="print-grid" aria-hidden="true"></div>
+  </dialog><dialog class="art-detail" id="mi" aria-labelledby="mi-title">
+    <form method="dialog"><button class="close" aria-label="关闭作品">×</button></form>
+    <div class="detail-art"><a href="/gallery/mi.jpg" target="_blank" rel="noopener" aria-label="打开高清图像"><img src="/gallery/mi.jpg" loading="lazy" alt="《吴江舟中诗卷》"></a></div>
+    <div class="detail-copy">
+      <p class="kicker">米芾</p>
+      <h2 id="mi-title">《吴江舟中诗卷》</h2>
+      <p class="medium">北宋 · 约1095年 · 纸本墨书</p>
+      <p class="history">米芾（1051–1107）悬臂运笔，以肘带动笔锋。手卷中的字随笔势或倾斜，或舒展，或收紧，显出行笔的快慢。</p>
+      <h3>临习提示</h3>
+      <p>从同一列选三个相邻的字临写，观察笔画的轻重，留意字与字之间疏密的变化。</p>
+      <div class="detail-actions"><button class="action" type="button" data-print>打印临习纸</button>
+        <a href="https://www.metmuseum.org/art/collection/search/39919" target="_blank" rel="noopener">大都会艺术博物馆藏品档案 ↗</a>
+      </div>
+    </div>
+    <div class="print-grid" aria-hidden="true"></div>
+  </dialog><dialog class="art-detail" id="zhao" aria-labelledby="zhao-title">
+    <form method="dialog"><button class="close" aria-label="关闭作品">×</button></form>
+    <div class="detail-art"><a href="/gallery/zhao-detail.jpg" target="_blank" rel="noopener" aria-label="打开高清图像"><img src="/gallery/zhao-detail.jpg" loading="lazy" alt="《王羲之轶事四则》"></a></div>
+    <div class="detail-copy">
+      <p class="kicker">赵孟頫</p>
+      <h2 id="zhao-title">《王羲之轶事四则》</h2>
+      <p class="medium">元代 · 14世纪10年代 · 纸本墨书</p>
+      <p class="history">赵孟頫（1254–1322）取法古人。这卷草书讲述了四世纪书家王羲之的轶事，也可见赵氏对王羲之笔法的研习。</p>
+      <h3>临习提示</h3>
+      <p>选一小段从上到下临写。留意哪些笔画相连，哪些地方以留白断开笔势。</p>
+      <div class="detail-actions"><button class="action" type="button" data-print>打印临习纸</button>
+        <a href="/gallery/zhao.jpg" target="_blank" rel="noopener">查看完整手卷 ↗</a>
+        <a href="https://www.metmuseum.org/art/collection/search/40509" target="_blank" rel="noopener">大都会艺术博物馆藏品档案 ↗</a>
+      </div>
+    </div>
+    <div class="print-grid" aria-hidden="true"></div>
+  </dialog><dialog class="art-detail" id="wang" aria-labelledby="wang-title">
+    <form method="dialog"><button class="close" aria-label="关闭作品">×</button></form>
+    <div class="detail-art"><a href="/gallery/wang.jpg" target="_blank" rel="noopener" aria-label="打开高清图像"><img src="/gallery/wang.jpg" loading="lazy" alt="《清凉山诗轴》"></a></div>
+    <div class="detail-copy">
+      <p class="kicker">王铎</p>
+      <h2 id="wang-title">《清凉山诗轴》</h2>
+      <p class="medium">明末 · 1641年 · 纸本墨书</p>
+      <p class="history">王铎（1592–1652）在友人的宴席上作此诗。这幅行书立轴墨色浓重，笔画之间留白疏密相间。写毕提纸时墨迹未干，局部可见流墨。</p>
+      <h3>临习提示</h3>
+      <p>选几个相邻的字纵向临写，比较粗重与细轻的笔画如何影响字的重心。</p>
+      <div class="detail-actions"><button class="action" type="button" data-print>打印临习纸</button>
+        <a href="https://www.metmuseum.org/art/collection/search/49029" target="_blank" rel="noopener">大都会艺术博物馆藏品档案 ↗</a>
+      </div>
+    </div>
+    <div class="print-grid" aria-hidden="true"></div>
+  </dialog>
+  <footer class="museum-wrap museum-footer"><div>
+    <p><a href="https://betweenthestrokes.github.io/zh/" hreflang="zh-Hans">中国大陆访问入口</a></p>
+    <section class="order-help" aria-labelledby="order-help-title">
+      <h2 id="order-help-title">练习册购买与下载</h2>
+      <p>练习册由笔画之间编写。购买后，Payhip 会将下载链接发送到您结账时使用的邮箱。</p>
+      <p>收不到邮件或打不开文件？请联系 <a href="mailto:yiyisher11@gmail.com">yiyisher11@gmail.com</a>，并附上练习册名称。</p>
+      <p><a href="https://payhip.com/terms/end-user">Payhip 买家许可协议（英文）</a> · <a href="https://payhip.com/privacy">Payhip 隐私政策（英文）</a></p>
+    </section>
+    <p>清 · 翁同龢《楷书对联》。纽约大都会艺术博物馆藏，1976 年以西摩基金购藏。藏品编号 1976.384.2a, b。图像属公有领域。 <a href="https://www.metmuseum.org/art/collection/search/36122">查看馆藏档案 ↗</a></p>
+    <p>本课依据馆藏原作独立编写。</p>
+  <p><a href="/zh/chinese-calligraphy-practice-booklet/">七页中文书法入门套装</a></p>
+  </div>
+    <a href="#lesson">返回入口 ↑</a>
+  </footer>
+</body></html>
